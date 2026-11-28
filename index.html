@@ -29,11 +29,50 @@
             <span class="online-dot"></span>
             <span>SYSTEM ONLINE</span>
             <strong id="clock">--:--:--</strong>
-            <button id="dispatch-open">+ Dispatch Missiom</button>
+            <button id="dispatch-open">+ Dispatch Mission</button>
             
         </div>
 
     </header>
+<main class="dashboard" id="dashboard">
+
+    <div class="stats-container">
+
+        <!-- Card 1: Rover Online -->
+        <div class="stat-card active-card">
+            <p class="stat-heading">ROVER ONLINE</p>
+            <h2 class="stat-value">5 / 6</h2>
+            <p class="stat-description">Active rover units</p>
+        </div>
+
+        <!-- Card 2: full Battery -->
+        <div class="stat-card">
+            <p class="stat-heading">FULL BATTERY</p>
+            <h2 class="stat-value">100%</h2>
+            <p class="stat-description">Fleet battery level</p>
+        </div>
+
+        <!-- Card 3: Open Alerts -->
+        <div class="stat-card">
+            <p class="stat-heading">
+                OPEN ALERTS <span class="static-label">Static</span>
+            </p>
+            <h2 class="stat-value">0</h2>
+            <p class="stat-description">Requires attention</p>
+        </div>
+
+        <!-- Card 4: Distance Today -->
+        <div class="stat-card">
+            <p class="stat-heading">DISTANCE TODAY</p>
+            <h2 class="stat-value">17.3 km</h2>
+            <p class="stat-description">Total simulated distance</p>
+        </div>
+
+    </div>
+
+</main>
+
+
     <script src="script.js"></script>
 </body>
 </html>

@@ -95,3 +95,100 @@ button {
 button:hover {
     background: #1765c3;
 }
+
+/* ============================= */
+/* NETRA DASHBOARD STAT CARDS    */
+/* ============================= */
+
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100%;
+}
+
+/* Individual Card */
+
+.stat-card {
+    background-color: #15263d;
+    border: 1px solid #29415f;
+    border-radius: 15px;
+    padding: 26px;
+    min-height: 167px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+/* First Card Highlight */
+
+.stat-card.active-card {
+    border: 1px solid #3288ff;
+}
+
+/* Card Heading */
+
+.stat-heading {
+    color: #9bb9dc;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    margin: 4px 0 17px;
+}
+
+/* Card Values */
+
+.stat-value {
+    color: #4b9aff;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+/* Card Description */
+
+.stat-description {
+    color: #a9c5e8;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Static Label */
+
+.static-label {
+    font-size: 12px;
+    color: #a9c5e8;
+}
+
+/* Hover Effect */
+
+.stat-card:hover {
+    border-color: #3288ff;
+}
+
+/* ============================= */
+/* RESPONSIVE DESIGN             */
+/* ============================= */
+
+/* Tablets */
+
+@media (max-width: 1000px) {
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Phones */
+
+@media (max-width: 600px) {
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card {
+        padding: 22px;
+    }
+}
+#dashboard{
+    margin-bottom: 50px;
+}
+
