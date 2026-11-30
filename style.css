@@ -192,3 +192,204 @@ button:hover {
     margin-bottom: 50px;
 }
 
+
+
+/* ===== FLEET OVERVIEW ===== */
+
+.fleet-overview {
+    width: 100%;
+    margin-top: 32px;
+    color: #ffffff;
+}
+
+/* Fleet Heading */
+
+.fleet-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.fleet-heading h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.fleet-heading p {
+    font-size: 18px;
+    color: #8db8ed;
+}
+
+/* Live Monitoring Badge */
+
+.live-monitoring {
+    background: #103c35;
+    color: #20e6ac;
+    padding: 10px 17px;
+    border-radius: 25px;
+    font-size: 12px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.live-dot {
+    height: 7px;
+    width: 7px;
+    background: #20e6ac;
+    border-radius: 50%;
+}
+
+/* Fleet Management Box */
+
+.fleet-container {
+    background: #304b65;
+    border: 1px solid #c5d3e0;
+    border-radius: 8px;
+
+    padding: 25px;
+    width: 100%;
+}
+
+/* Table Header */
+
+.fleet-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.fleet-header h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.fleet-header p {
+    font-size: 14px;
+    color: #9fc2e9;
+}
+
+/* Search Input */
+
+#roverSearch {
+    background: #091629;
+    color: white;
+
+    border: 1px solid #243c56;
+    border-radius: 7px;
+
+    padding: 13px;
+    width: 212px;
+
+    font-size: 14px;
+    outline: none;
+}
+
+#roverSearch::placeholder {
+    color: #8195aa;
+}
+
+#roverSearch:focus {
+    border-color: #4b9cff;
+}
+
+/* Table Responsive */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* Fleet Table */
+
+.fleet-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.fleet-table th {
+    color: #a9c5e4;
+    font-size: 13px;
+    font-weight: 500;
+
+    padding: 14px;
+    border-bottom: 1px solid #4d8bc4;
+}
+
+.fleet-table td {
+    color: #ffffff;
+    font-size: 14px;
+
+    padding: 16px 14px;
+    border-bottom: 1px solid #29445e;
+}
+
+/* First Row Highlight */
+
+.fleet-table tbody tr:first-child {
+    background: #25496e;
+}
+
+.fleet-table tbody tr:first-child td {
+    border-bottom: 1px solid #438fda;
+    border-top: 1px solid #438fda;
+}
+
+/* Hover Effect */
+
+.fleet-table tbody tr:hover {
+    background: #3b5b79;
+    transition: 0.2s;
+}
+
+/* Bottom Note */
+
+.table-note {
+    color: #9fc2e9;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .fleet-heading {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    .fleet-header {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    #roverSearch {
+        width: 100%;
+    }
+
+    .fleet-container {
+        padding: 15px;
+    }
+
+    .fleet-table {
+        min-width: 850px;
+    }
+
+    .fleet-heading h2 {
+        font-size: 25px;
+    }
+}
+.dashboard {
+    padding-top: 40px;
+}
+
+
