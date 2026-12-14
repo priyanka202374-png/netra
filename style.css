@@ -399,5 +399,49 @@ button:hover {
     font-weight: bold;
 }
 
+/* Rover image and video grid */
+.rover-media-section {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    margin-top: 32px;
+}
+
+.rover-media-card {
+    min-width: 0;
+    overflow: hidden;
+    background: #15263d;
+    border: 1px solid #29415f;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.rover-media-card h2 {
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+.rover-image,
+.rover-video {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #091629;
+}
+
+@media (max-width: 768px) {
+    .rover-media-section {
+        grid-template-columns: 1fr;
+    }
+
+    .rover-image,
+    .rover-video {
+        height: auto;
+        aspect-ratio: 16 / 9;
+    }
+}
 
 
